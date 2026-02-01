@@ -1,0 +1,1544 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Shop.Co</title>
+    <link rel="stylesheet" href="dist/css/style.css" />
+  </head>
+  <body>
+    <!-- Header Section Start-->
+    <header class="w-full py-5 shadow-lg">
+      <nav class="flex w-full justify-between items-center px-5 relative">
+        <div id="hamburger" class="flex flex-col w-7 cursor-pointer md:hidden">
+          <span class="w-full inline-block h-0.5 bg-slate-800 rounded-full"></span>
+          <span class="w-full inline-block mt-1.5 h-0.5 bg-slate-800 rounded-full"></span>
+          <span class="w-full inline-block mt-1.5 h-0.5 bg-slate-800 rounded-full"></span>
+        </div>
+        <div class="w-1/2 md:w-1/6">
+          <a href="#" class="font-extrabold text-2xl">SHOP.CO</a>
+        </div>
+        <div
+          id="menu"
+          class="hidden md:flex absolute justify-evenly top-16 right-0 left-4 w-1/2 h-52 md:h-0 md:w-full items-center md:relative md:top-0 rounded-lg p-4 bg-white shadow-xl md:bg-transparent md:shadow-none"
+        >
+          <ul class="flex justify-evenly w-2/3 mr-5 flex-col h-full md:flex-row md:items-center">
+            <li><a href="#shop" class="text-slate-800 text-lg">Shop</a></li>
+            <li><a href="#shop" class="text-slate-800 text-lg">On Sale</a></li>
+            <li><a href="#shop" class="text-slate-800 text-lg">New Arrivals</a></li>
+            <li><a href="#shop" class="text-slate-800 text-lg">Brands</a></li>
+          </ul>
+          <form action="">
+            <div class="md:flex bg-gray-300 py-2 px-4 w-ful rounded-full hidden">
+              <svg
+                id="Search_24"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+                class="mr-5"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.46 0 0 0.46 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: #515151;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-25.45, -24.95)"
+                    d="M 21 3 C 11.621094 3 4 10.621094 4 20 C 4 29.378906 11.621094 37 21 37 C 24.710938 37 28.140625 35.804688 30.9375 33.78125 L 44.09375 46.90625 L 46.90625 44.09375 L 33.90625 31.0625 C 36.460938 28.085938 38 24.222656 38 20 C 38 10.621094 30.378906 3 21 3 Z M 21 5 C 29.296875 5 36 11.703125 36 20 C 36 28.296875 29.296875 35 21 35 C 12.703125 35 6 28.296875 6 20 C 6 11.703125 12.703125 5 21 5 Z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <input type="text" name="" id="" placeholder="Masukan yang anda cari" class="outline-0 text-sm" />
+            </div>
+          </form>
+        </div>
+        <div class="flex gap-4">
+          <svg
+            id="Search_24"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+            class="md:hidden"
+          >
+            <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+            <g transform="matrix(0.83 0 0 0.83 12 12)">
+              <path
+                style="
+                  stroke: none;
+                  stroke-width: 1;
+                  stroke-dasharray: none;
+                  stroke-linecap: butt;
+                  stroke-dashoffset: 0;
+                  stroke-linejoin: miter;
+                  stroke-miterlimit: 4;
+                  fill: rgb(0, 0, 0);
+                  fill-rule: nonzero;
+                  opacity: 1;
+                "
+                transform=" translate(-15.01, -15.01)"
+                d="M 13 3 C 7.4889971 3 3 7.4889971 3 13 C 3 18.511003 7.4889971 23 13 23 C 15.396508 23 17.597385 22.148986 19.322266 20.736328 L 25.292969 26.707031 C 25.54378557313715 26.968271794792877 25.916235992218144 27.07350663500295 26.26667805152247 26.982149810984033 C 26.617120110826793 26.89079298696512 26.89079298696512 26.617120110826793 26.982149810984033 26.26667805152247 C 27.07350663500295 25.916235992218144 26.968271794792877 25.54378557313715 26.707031 25.292969 L 20.736328 19.322266 C 22.148986 17.597385 23 15.396508 23 13 C 23 7.4889971 18.511003 3 13 3 z M 13 5 C 17.430123 5 21 8.5698774 21 13 C 21 17.430123 17.430123 21 13 21 C 8.5698774 21 5 17.430123 5 13 C 5 8.5698774 8.5698774 5 13 5 z"
+                stroke-linecap="round"
+              />
+            </g>
+          </svg>
+          <svg
+            id="Shopping_Cart_24"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          >
+            <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+            <g transform="matrix(0.74 0 0 0.74 12 12)">
+              <path
+                style="
+                  stroke: none;
+                  stroke-width: 1;
+                  stroke-dasharray: none;
+                  stroke-linecap: butt;
+                  stroke-dashoffset: 0;
+                  stroke-linejoin: miter;
+                  stroke-miterlimit: 4;
+                  fill: rgb(0, 0, 0);
+                  fill-rule: nonzero;
+                  opacity: 1;
+                "
+                transform=" translate(-14.49, -14.5)"
+                d="M 2 2 C 1.6393640834224308 1.9948997104545152 1.303918635428393 2.184375296169332 1.122112278513483 2.495872849714331 C 0.9403059215985725 2.8073704032593296 0.9403059215985727 3.1926295967406713 1.1221122785134834 3.50412715028567 C 1.3039186354283938 3.815624703830669 1.6393640834224317 4.005100289545485 2.000000000000001 4 L 3.8789062 4 C 4.1048086 4 4.2933102 4.1414634 4.3574219 4.359375 L 8.6191406 18.847656 C 8.993174 20.11937 10.169409 21 11.496094 21 L 22.472656 21 C 23.821072 21 25.011657 20.088693 25.367188 18.789062 L 27.964844 9.2636719 C 28.047017279661716 8.962895796420794 27.984208480769574 8.641003395545019 27.794990900552204 8.393182049185722 C 27.605773320334833 8.145360702826427 27.31179915232613 7.9999686414769915 27 8 L 7.5136719 8 L 6.2773438 3.7949219 C 6.276692733488541 3.7949212642317183 6.276041666511459 3.7949212642317183 6.275390599999999 3.7949218999999994 C 5.9634991 2.7348335 4.9830041 2 3.8789062 2 L 2 2 z M 12 23 C 10.895430500338414 23 10 23.895430500338414 10 25 C 10 26.104569499661586 10.895430500338414 27 12 27 C 13.104569499661586 27 14 26.104569499661586 14 25 C 14 23.895430500338414 13.104569499661586 23 12 23 z M 22 23 C 20.895430500338414 23 20 23.895430500338414 20 25 C 20 26.104569499661586 20.895430500338414 27 22 27 C 23.104569499661586 27 24 26.104569499661586 24 25 C 24 23.895430500338414 23.104569499661586 23 22 23 z"
+                stroke-linecap="round"
+              />
+            </g>
+          </svg>
+          <svg
+            id="Male_User_24"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            xmlns="http://www.w3.org/2000/svg"
+            xmlns:xlink="http://www.w3.org/1999/xlink"
+          >
+            <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+            <g transform="matrix(0.83 0 0 0.83 12 12)">
+              <path
+                style="
+                  stroke: none;
+                  stroke-width: 1;
+                  stroke-dasharray: none;
+                  stroke-linecap: butt;
+                  stroke-dashoffset: 0;
+                  stroke-linejoin: miter;
+                  stroke-miterlimit: 4;
+                  fill: rgb(0, 0, 0);
+                  fill-rule: nonzero;
+                  opacity: 1;
+                "
+                transform=" translate(-15, -15)"
+                d="M 15 3 C 8.373 3 3 8.373 3 15 C 3 21.627 8.373000000000001 27 15 27 C 21.627 27 27 21.627 27 15 C 27 8.373 21.627 3 15 3 z M 8 22.141 C 9.167 18.641 12.667 20.006999999999998 13.25 18.110999999999997 L 13.25 16.846999999999998 C 12.988 16.706 12.237 15.737999999999998 12.158 14.981999999999998 C 11.950999999999999 14.963999999999997 11.626999999999999 14.758999999999997 11.530999999999999 13.947999999999997 C 11.479999999999999 13.512999999999996 11.684 13.267999999999997 11.806999999999999 13.190999999999997 C 11.806999999999999 13.190999999999997 11.498999999999999 12.488999999999997 11.498999999999999 11.791999999999998 C 11.5 9.72 12.526 8 15 8 C 16.336 8 16.75 8.947 16.75 8.947 C 17.944 8.947 18.5 10.255999999999998 18.5 11.790999999999999 C 18.5 12.556 18.192 13.189999999999998 18.192 13.189999999999998 C 18.316 13.266999999999998 18.52 13.511999999999997 18.469 13.946999999999997 C 18.373 14.757999999999997 18.049 14.962999999999997 17.842000000000002 14.980999999999998 C 17.763 15.736999999999998 17.013 16.705 16.750000000000004 16.845999999999997 L 16.750000000000004 18.109999999999996 C 17.333000000000002 20.006999999999994 20.833000000000006 18.640999999999995 22.000000000000004 22.140999999999995 C 22.000000000000004 22.140999999999995 19.382000000000005 24.999999999999993 15.000000000000004 24.999999999999993 C 10.593 25 8 22.141 8 22.141 z"
+                stroke-linecap="round"
+              />
+            </g>
+          </svg>
+        </div>
+      </nav>
+    </header>
+    <!-- Header Section End-->
+    <!-- Hero Section Start -->
+    <section id="home" class="bg-slate-200 pt-16 md:pb-10">
+      <div class="flex flex-wrap items-center">
+        <div class="w-full md:w-1/2 px-6 md:px-10">
+          <h1 class="text-5xl uppercase font-bold mb-3">Find Clothes That Matches Your Style</h1>
+          <p class="text-slate-500 font-sm mb-3">
+            Browse through our diverse range of meticulously crafted garments, designed to bring out your individuality
+            and cater to your sense of style.
+          </p>
+          <a
+            href="#shop"
+            class="block w-full py-3 bg-black rounded-full text-white text-center mb-3 hover:bg-slate-800 hover:text-slate-200 transition duration-300 ease-in-out md:w-1/3"
+            >Shop Now</a
+          >
+          <div class="my-8 flex flex-wrap justify-center w-full">
+            <div class="mt-2 pr-3 md:w-1/3">
+              <h1 class="font-bold text-4xl md:text-2xl">200+</h1>
+              <p class="text-slate-600 text-base">International Brands</p>
+            </div>
+            <div class="mt-2 pr-3 md:w-1/3">
+              <h1 class="font-bold text-4xl md:text-2xl">2,000+</h1>
+              <p class="text-slate-600 text-base">Hight-Quality Products</p>
+            </div>
+            <div class="mt-2 pr-3 md:w-1/3">
+              <h1 class="font-bold text-4xl md:text-2xl">30,000+</h1>
+              <p class="text-slate-600 text-base">Happy Customers</p>
+            </div>
+          </div>
+        </div>
+        <div class="w-full md:w-1/2 md:px-4">
+          <img src="dist/img/hero.jpg" alt="" class="md:rounded-lg md:h-full bg-center" />
+        </div>
+      </div>
+    </section>
+    <!-- Hero Section End -->
+    <!-- Brands Start -->
+    <section id="brands">
+      <div class="w-full flex flex-wrap bg-slate-950 justify-center items-center px-5">
+        <img src="dist/img/brands/versace.png" alt="" class="w-1/3 px-5 py-3 md:py-12 md:w-1/5 md:h-40" />
+        <img src="dist/img/brands/zara.png" alt="" class="w-1/3 px-5 py-3 md:py-12 md:w-1/5 md:h-40" />
+        <img src="dist/img/brands/gucci.png" alt="" class="w-1/3 px-5 py-3 md:py-12 md:w-1/5 md:h-40" />
+        <img src="dist/img/brands/prada.png" alt="" class="w-1/3 px-5 py-3 md:py-12 md:w-1/5 md:h-40" />
+        <img src="dist/img/brands/calvin.png" alt="" class="w-1/3 px-5 py-3 md:py-12 md:w-1/5 md:h-40" />
+      </div>
+    </section>
+    <!-- Brands End -->
+
+    <!-- Section new arrivals start -->
+    <section class="py-20 px-5 w-full">
+      <div class="w-full flex flex-wrap justify-center">
+        <h1 class="text-center text-4xl font-extrabold uppercase mb-10">New Arrivals</h1>
+        <div class="flex flex-wrap">
+          <div class="w-1/2 px-1 md:w-1/4">
+            <div class="w-full bg-gray-300 rounded-lg overflow-hidden">
+              <img src="dist/img/shop/tshirt.png" alt="" class="bg-cover bg-center" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3">T-shirt with Tape Details</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.4 0 0 0.4 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-25, -24.8)"
+                    d="M 25 1 C 24.587448437819113 1.0003573899416984 24.21745171913152 1.2540028470630233 24.068359 1.638671900000001 L 17.902344 17.535156 L 0.94921875 18.400391 C 0.5361244089496604 18.421301271604477 0.1785245802706652 18.694352310895226 0.04954463953851285 19.08735148259298 C -0.07943530119363951 19.480350654290728 0.04682045204112695 19.912200156205603 0.36718749999999956 20.173828 L 13.568359 30.966797 L 9.2324219 47.34375 C 9.12646962864894 47.742800908399424 9.276630584445037 48.1659432996735 9.610426980225581 48.40894016686066 C 9.944223376006123 48.65193703404781 10.393034545033865 48.66483395207868 10.740234 48.441406 L 25 39.289062 L 39.259766 48.441406 C 39.60696545264548 48.66483388017553 40.055776569605634 48.651936924345584 40.38957292468266 48.408940070673886 C 40.72336927975969 48.16594321700219 40.873530228824 47.742800877413245 40.767578 47.34375 L 36.431641 30.966797 L 49.632812 20.173828 C 49.95317902219769 19.912200187302915 50.079434793103644 19.480350742069874 49.950454914740824 19.087351591605163 C 49.821475036378004 18.69435244114045 49.46387529654981 18.421301366962094 49.050781 18.400391 L 32.097656 17.535156 L 25.931641 1.6386719 C 25.782548280868475 1.2540028470630227 25.412551562180887 1.0003573899416978 25 1 z M 25 4.7636719 L 30.466797 18.861328 C 30.60968898779115 19.229141631031354 30.955496183370457 19.478551484728474 31.349609 19.498047 L 46.359375 20.265625 L 34.667969 29.826172 C 34.36460539586974 30.074211371141768 34.23404925803034 30.47656788718194 34.333984 30.855469 L 38.175781 45.369141 L 25.541016 37.257812 C 25.211478939746424 37.04585360168865 24.788521060253576 37.04585360168865 24.458984 37.257812 L 11.824219 45.369141 L 15.666016 30.855469 C 15.765950741969661 30.47656788718194 15.635394604130266 30.074211371141768 15.332031 29.826172 L 3.640625 20.265625 L 18.650391 19.498047 C 19.044503816629543 19.478551484728474 19.39031101220885 19.229141631031354 19.533203 18.861328 L 25 4.7636719 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">4.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <p class="font-bold text-xl mt-1">$120</p>
+          </div>
+
+          <div class="w-1/2 px-1 md:w-1/4">
+            <div class="w-full bg-gray-300 rounded-lg">
+              <img src="dist/img/shop/skiny.png" alt="" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3 ">Skinny Fit Jeans</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.4 0 0 0.4 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-25, -24.8)"
+                    d="M 25 1 C 24.587448437819113 1.0003573899416984 24.21745171913152 1.2540028470630233 24.068359 1.638671900000001 L 17.902344 17.535156 L 0.94921875 18.400391 C 0.5361244089496604 18.421301271604477 0.1785245802706652 18.694352310895226 0.04954463953851285 19.08735148259298 C -0.07943530119363951 19.480350654290728 0.04682045204112695 19.912200156205603 0.36718749999999956 20.173828 L 13.568359 30.966797 L 9.2324219 47.34375 C 9.12646962864894 47.742800908399424 9.276630584445037 48.1659432996735 9.610426980225581 48.40894016686066 C 9.944223376006123 48.65193703404781 10.393034545033865 48.66483395207868 10.740234 48.441406 L 25 39.289062 L 39.259766 48.441406 C 39.60696545264548 48.66483388017553 40.055776569605634 48.651936924345584 40.38957292468266 48.408940070673886 C 40.72336927975969 48.16594321700219 40.873530228824 47.742800877413245 40.767578 47.34375 L 36.431641 30.966797 L 49.632812 20.173828 C 49.95317902219769 19.912200187302915 50.079434793103644 19.480350742069874 49.950454914740824 19.087351591605163 C 49.821475036378004 18.69435244114045 49.46387529654981 18.421301366962094 49.050781 18.400391 L 32.097656 17.535156 L 25.931641 1.6386719 C 25.782548280868475 1.2540028470630227 25.412551562180887 1.0003573899416978 25 1 z M 25 4.7636719 L 30.466797 18.861328 C 30.60968898779115 19.229141631031354 30.955496183370457 19.478551484728474 31.349609 19.498047 L 46.359375 20.265625 L 34.667969 29.826172 C 34.36460539586974 30.074211371141768 34.23404925803034 30.47656788718194 34.333984 30.855469 L 38.175781 45.369141 L 25.541016 37.257812 C 25.211478939746424 37.04585360168865 24.788521060253576 37.04585360168865 24.458984 37.257812 L 11.824219 45.369141 L 15.666016 30.855469 C 15.765950741969661 30.47656788718194 15.635394604130266 30.074211371141768 15.332031 29.826172 L 3.640625 20.265625 L 18.650391 19.498047 C 19.044503816629543 19.478551484728474 19.39031101220885 19.229141631031354 19.533203 18.861328 L 25 4.7636719 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">4.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <div class="mt-1 flex gap-4 items-center">
+              <p class="font-bold text-xl">$120</p>
+              <p class="font-bold text-xl text-gray-500 line-through">$120</p>
+              <p class="py-1 px-2 bg-red-200 text-red-600 text-sm rounded-full">-20%</p>
+            </div>
+          </div>
+
+          <div class="w-1/2 px-1 hidden md:block md:w-1/4 mt-5 md:mt-0">
+            <div class="w-full bg-gray-300 rounded-lg overflow-hidden">
+              <img src="dist/img/shop/kemeja.png" alt="" class="bg-cover bg-center" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3">Vertical Striped Shirt</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">5.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <div class="mt-1 flex gap-2 items-center">
+              <p class="font-bold text-xl">$212</p>
+              <p class="font-bold text-xl text-gray-500 line-through">$235</p>
+              <p class="py-1 px-2 bg-red-200 text-red-600 text-sm rounded-full">-20%</p>
+            </div>
+          </div>
+
+          <div class="w-1/2 px-1 hidden md:block md:w-1/4 mt-5 md:mt-0">
+            <div class="w-full bg-gray-300 rounded-lg">
+              <img src="dist/img/shop/shirt.png" alt="" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3 ">Courage Graphic T-Shirt</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.4 0 0 0.4 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-25, -24.8)"
+                    d="M 25 1 C 24.587448437819113 1.0003573899416984 24.21745171913152 1.2540028470630233 24.068359 1.638671900000001 L 17.902344 17.535156 L 0.94921875 18.400391 C 0.5361244089496604 18.421301271604477 0.1785245802706652 18.694352310895226 0.04954463953851285 19.08735148259298 C -0.07943530119363951 19.480350654290728 0.04682045204112695 19.912200156205603 0.36718749999999956 20.173828 L 13.568359 30.966797 L 9.2324219 47.34375 C 9.12646962864894 47.742800908399424 9.276630584445037 48.1659432996735 9.610426980225581 48.40894016686066 C 9.944223376006123 48.65193703404781 10.393034545033865 48.66483395207868 10.740234 48.441406 L 25 39.289062 L 39.259766 48.441406 C 39.60696545264548 48.66483388017553 40.055776569605634 48.651936924345584 40.38957292468266 48.408940070673886 C 40.72336927975969 48.16594321700219 40.873530228824 47.742800877413245 40.767578 47.34375 L 36.431641 30.966797 L 49.632812 20.173828 C 49.95317902219769 19.912200187302915 50.079434793103644 19.480350742069874 49.950454914740824 19.087351591605163 C 49.821475036378004 18.69435244114045 49.46387529654981 18.421301366962094 49.050781 18.400391 L 32.097656 17.535156 L 25.931641 1.6386719 C 25.782548280868475 1.2540028470630227 25.412551562180887 1.0003573899416978 25 1 z M 25 4.7636719 L 30.466797 18.861328 C 30.60968898779115 19.229141631031354 30.955496183370457 19.478551484728474 31.349609 19.498047 L 46.359375 20.265625 L 34.667969 29.826172 C 34.36460539586974 30.074211371141768 34.23404925803034 30.47656788718194 34.333984 30.855469 L 38.175781 45.369141 L 25.541016 37.257812 C 25.211478939746424 37.04585360168865 24.788521060253576 37.04585360168865 24.458984 37.257812 L 11.824219 45.369141 L 15.666016 30.855469 C 15.765950741969661 30.47656788718194 15.635394604130266 30.074211371141768 15.332031 29.826172 L 3.640625 20.265625 L 18.650391 19.498047 C 19.044503816629543 19.478551484728474 19.39031101220885 19.229141631031354 19.533203 18.861328 L 25 4.7636719 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">4.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <p class="font-bold text-xl text-gray-800">$145</p>
+          </div>
+          
+        </div>
+        <a href="" class="w-full text-center mt-10 py-2 border border-gray-400 rounded-full text-gray-700 hover:bg-gray-300 hover:text-gray-800 transition duration-300 hover:border-gray-300 md:w-1/3 mx-auto "
+          >View All</a
+        >
+      </div>
+    </section>
+    <!-- Section new arrivals end -->
+    <hr class="w-full h-0.5 bg-gray-300 border-0 mx-2" />
+
+    <!-- Section Top Selling start -->
+    <section class="py-20 px-5 w-full">
+      <div class="w-full flex flex-wrap justify-center">
+        <h1 class="text-center text-4xl font-extrabold uppercase mb-10">Top Selling</h1>
+        <div class="flex flex-wrap">
+          
+          <div class="w-1/2 px-1 md:w-1/4">
+            <div class="w-full bg-gray-300 rounded-lg overflow-hidden">
+              <img src="dist/img/shop/kemeja.png" alt="" class="bg-cover bg-center" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3">Vertical Striped Shirt</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">5.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <div class="mt-1 flex gap-2 items-center">
+              <p class="font-bold text-xl">$212</p>
+              <p class="font-bold text-xl text-gray-500 line-through">$235</p>
+              <p class="py-1 px-2 bg-red-200 text-red-600 text-sm rounded-full">-20%</p>
+            </div>
+          </div>
+
+          <div class="w-1/2 px-1 md:w-1/4">
+            <div class="w-full bg-gray-300 rounded-lg">
+              <img src="dist/img/shop/shirt.png" alt="" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3 ">Courage Graphic T-Shirt</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.4 0 0 0.4 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-25, -24.8)"
+                    d="M 25 1 C 24.587448437819113 1.0003573899416984 24.21745171913152 1.2540028470630233 24.068359 1.638671900000001 L 17.902344 17.535156 L 0.94921875 18.400391 C 0.5361244089496604 18.421301271604477 0.1785245802706652 18.694352310895226 0.04954463953851285 19.08735148259298 C -0.07943530119363951 19.480350654290728 0.04682045204112695 19.912200156205603 0.36718749999999956 20.173828 L 13.568359 30.966797 L 9.2324219 47.34375 C 9.12646962864894 47.742800908399424 9.276630584445037 48.1659432996735 9.610426980225581 48.40894016686066 C 9.944223376006123 48.65193703404781 10.393034545033865 48.66483395207868 10.740234 48.441406 L 25 39.289062 L 39.259766 48.441406 C 39.60696545264548 48.66483388017553 40.055776569605634 48.651936924345584 40.38957292468266 48.408940070673886 C 40.72336927975969 48.16594321700219 40.873530228824 47.742800877413245 40.767578 47.34375 L 36.431641 30.966797 L 49.632812 20.173828 C 49.95317902219769 19.912200187302915 50.079434793103644 19.480350742069874 49.950454914740824 19.087351591605163 C 49.821475036378004 18.69435244114045 49.46387529654981 18.421301366962094 49.050781 18.400391 L 32.097656 17.535156 L 25.931641 1.6386719 C 25.782548280868475 1.2540028470630227 25.412551562180887 1.0003573899416978 25 1 z M 25 4.7636719 L 30.466797 18.861328 C 30.60968898779115 19.229141631031354 30.955496183370457 19.478551484728474 31.349609 19.498047 L 46.359375 20.265625 L 34.667969 29.826172 C 34.36460539586974 30.074211371141768 34.23404925803034 30.47656788718194 34.333984 30.855469 L 38.175781 45.369141 L 25.541016 37.257812 C 25.211478939746424 37.04585360168865 24.788521060253576 37.04585360168865 24.458984 37.257812 L 11.824219 45.369141 L 15.666016 30.855469 C 15.765950741969661 30.47656788718194 15.635394604130266 30.074211371141768 15.332031 29.826172 L 3.640625 20.265625 L 18.650391 19.498047 C 19.044503816629543 19.478551484728474 19.39031101220885 19.229141631031354 19.533203 18.861328 L 25 4.7636719 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">4.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <p class="font-bold text-xl text-gray-800">$145</p>
+          </div>
+
+          <div class="w-1/2 px-1 hidden mt-5 md:mt-0 md:block md:w-1/4">
+            <div class="w-full bg-gray-300 rounded-lg overflow-hidden">
+              <img src="dist/img/shop/tshirt.png" alt="" class="bg-cover bg-center" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3">T-shirt with Tape Details</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.4 0 0 0.4 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-25, -24.8)"
+                    d="M 25 1 C 24.587448437819113 1.0003573899416984 24.21745171913152 1.2540028470630233 24.068359 1.638671900000001 L 17.902344 17.535156 L 0.94921875 18.400391 C 0.5361244089496604 18.421301271604477 0.1785245802706652 18.694352310895226 0.04954463953851285 19.08735148259298 C -0.07943530119363951 19.480350654290728 0.04682045204112695 19.912200156205603 0.36718749999999956 20.173828 L 13.568359 30.966797 L 9.2324219 47.34375 C 9.12646962864894 47.742800908399424 9.276630584445037 48.1659432996735 9.610426980225581 48.40894016686066 C 9.944223376006123 48.65193703404781 10.393034545033865 48.66483395207868 10.740234 48.441406 L 25 39.289062 L 39.259766 48.441406 C 39.60696545264548 48.66483388017553 40.055776569605634 48.651936924345584 40.38957292468266 48.408940070673886 C 40.72336927975969 48.16594321700219 40.873530228824 47.742800877413245 40.767578 47.34375 L 36.431641 30.966797 L 49.632812 20.173828 C 49.95317902219769 19.912200187302915 50.079434793103644 19.480350742069874 49.950454914740824 19.087351591605163 C 49.821475036378004 18.69435244114045 49.46387529654981 18.421301366962094 49.050781 18.400391 L 32.097656 17.535156 L 25.931641 1.6386719 C 25.782548280868475 1.2540028470630227 25.412551562180887 1.0003573899416978 25 1 z M 25 4.7636719 L 30.466797 18.861328 C 30.60968898779115 19.229141631031354 30.955496183370457 19.478551484728474 31.349609 19.498047 L 46.359375 20.265625 L 34.667969 29.826172 C 34.36460539586974 30.074211371141768 34.23404925803034 30.47656788718194 34.333984 30.855469 L 38.175781 45.369141 L 25.541016 37.257812 C 25.211478939746424 37.04585360168865 24.788521060253576 37.04585360168865 24.458984 37.257812 L 11.824219 45.369141 L 15.666016 30.855469 C 15.765950741969661 30.47656788718194 15.635394604130266 30.074211371141768 15.332031 29.826172 L 3.640625 20.265625 L 18.650391 19.498047 C 19.044503816629543 19.478551484728474 19.39031101220885 19.229141631031354 19.533203 18.861328 L 25 4.7636719 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">4.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <p class="font-bold text-xl mt-1">$120</p>
+          </div>
+
+          <div class="w-1/2 px-1 hidden mt-5 md:mt-0 md:block md:w-1/4">
+            <div class="w-full bg-gray-300 rounded-lg">
+              <img src="dist/img/shop/skiny.png" alt="" />
+            </div>
+            <h1 class="text-sm mt-3 font-semibold md:text-xl mb-3 ">Skinny Fit Jeans</h1>
+            <div class="flex items-center">
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.74 0 0 0.74 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-15, -14.69)"
+                    d="M 15.765 2.434 L 18.64 10.946000000000002 L 27.623 11.05 C 28.396 11.059000000000001 28.716 12.044 28.096 12.505 L 20.889 17.869 L 23.566 26.445 C 23.796 27.183 22.959 27.791 22.328 27.344 L 15 22.147 L 7.671 27.342999999999996 C 7.041 27.789999999999996 6.203 27.180999999999997 6.433 26.443999999999996 L 9.11 17.867999999999995 L 1.9029999999999996 12.503999999999994 C 1.2829999999999995 12.042999999999994 1.6029999999999995 11.057999999999995 2.3759999999999994 11.048999999999994 L 11.359 10.944999999999995 L 14.234 2.4329999999999945 C 14.482 1.701 15.518 1.701 15.765 2.434 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <svg
+                id="Star_24"
+                width="15"
+                height="15"
+                viewBox="0 0 24 24"
+                xmlns="http://www.w3.org/2000/svg"
+                xmlns:xlink="http://www.w3.org/1999/xlink"
+              >
+                <rect width="24" height="24" stroke="none" fill="#000000" opacity="0" />
+
+                <g transform="matrix(0.4 0 0 0.4 12 12)">
+                  <path
+                    style="
+                      stroke: none;
+                      stroke-width: 1;
+                      stroke-dasharray: none;
+                      stroke-linecap: butt;
+                      stroke-dashoffset: 0;
+                      stroke-linejoin: miter;
+                      stroke-miterlimit: 4;
+                      fill: orange;
+                      fill-rule: nonzero;
+                      opacity: 1;
+                    "
+                    transform=" translate(-25, -24.8)"
+                    d="M 25 1 C 24.587448437819113 1.0003573899416984 24.21745171913152 1.2540028470630233 24.068359 1.638671900000001 L 17.902344 17.535156 L 0.94921875 18.400391 C 0.5361244089496604 18.421301271604477 0.1785245802706652 18.694352310895226 0.04954463953851285 19.08735148259298 C -0.07943530119363951 19.480350654290728 0.04682045204112695 19.912200156205603 0.36718749999999956 20.173828 L 13.568359 30.966797 L 9.2324219 47.34375 C 9.12646962864894 47.742800908399424 9.276630584445037 48.1659432996735 9.610426980225581 48.40894016686066 C 9.944223376006123 48.65193703404781 10.393034545033865 48.66483395207868 10.740234 48.441406 L 25 39.289062 L 39.259766 48.441406 C 39.60696545264548 48.66483388017553 40.055776569605634 48.651936924345584 40.38957292468266 48.408940070673886 C 40.72336927975969 48.16594321700219 40.873530228824 47.742800877413245 40.767578 47.34375 L 36.431641 30.966797 L 49.632812 20.173828 C 49.95317902219769 19.912200187302915 50.079434793103644 19.480350742069874 49.950454914740824 19.087351591605163 C 49.821475036378004 18.69435244114045 49.46387529654981 18.421301366962094 49.050781 18.400391 L 32.097656 17.535156 L 25.931641 1.6386719 C 25.782548280868475 1.2540028470630227 25.412551562180887 1.0003573899416978 25 1 z M 25 4.7636719 L 30.466797 18.861328 C 30.60968898779115 19.229141631031354 30.955496183370457 19.478551484728474 31.349609 19.498047 L 46.359375 20.265625 L 34.667969 29.826172 C 34.36460539586974 30.074211371141768 34.23404925803034 30.47656788718194 34.333984 30.855469 L 38.175781 45.369141 L 25.541016 37.257812 C 25.211478939746424 37.04585360168865 24.788521060253576 37.04585360168865 24.458984 37.257812 L 11.824219 45.369141 L 15.666016 30.855469 C 15.765950741969661 30.47656788718194 15.635394604130266 30.074211371141768 15.332031 29.826172 L 3.640625 20.265625 L 18.650391 19.498047 C 19.044503816629543 19.478551484728474 19.39031101220885 19.229141631031354 19.533203 18.861328 L 25 4.7636719 z"
+                    stroke-linecap="round"
+                  />
+                </g>
+              </svg>
+              <p class="text-sm ml-2">4.0/<span class="text-gray-500">5</span></p>
+            </div>
+            <div class="mt-1 flex gap-4 items-center">
+              <p class="font-bold text-xl">$120</p>
+              <p class="font-bold text-xl text-gray-500 line-through">$120</p>
+              <p class="py-1 px-2 bg-red-200 text-red-600 text-sm rounded-full">-20%</p>
+            </div>
+          </div>
+        </div>
+        <a href="" class="w-full text-center mt-10 py-2 border border-gray-400 rounded-full text-gray-700 hover:bg-gray-300 hover:text-gray-800 transition duration-300 hover:border-gray-300 md:w-1/3 mx-auto "
+          >View All</a
+        >
+      </div>
+    </section>
+    <!-- Section Top Selling end -->
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
